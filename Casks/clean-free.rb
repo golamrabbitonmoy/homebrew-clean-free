@@ -1,6 +1,6 @@
 cask "clean-free" do
-  version "0.3.0"
-  sha256 "ac361096959651331b37635598094d3a027ad69df447a7e49b9e9de40045f994"
+  version "0.3.1"
+  sha256 "4b8d21a662918a39e3cf3a5e1c450501e7e241528678aea007b2f9c13d99d69e"
 
   url "https://github.com/golamrabbitonmoy/clean-free-releases/releases/download/v#{version}/Clean-Free.dmg"
   name "Clean Free"
